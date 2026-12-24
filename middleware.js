@@ -65,5 +65,5 @@ export default async function middleware(request) {
 }
 
 export const config = {
-  matcher: ['/', '/((?!api|_next/static|_vercel|favicon.ico).*)'],
+  matcher: ['/', '/index.html', '/player.html', '/watch.html', '/about.html', '/privacy.html'],
 };
